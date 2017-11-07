@@ -6,7 +6,14 @@ The package functions prefer to return types by this order:
  - dict
  - function
 
-It should never return:
+They will never return:
 
  - list
  - plain object
+
+### Why?
+
+ - Performance
+ - Immutability
+ - The Pythonic Way
+ - Common sense
