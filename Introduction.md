@@ -1,3 +1,5 @@
+Slides: https://docs.google.com/a/kanghealth.io/presentation/d/1Olybm12kvVzeBjWCqGMRlJ3MqRrpwYwFLMIDk3szL78/edit?usp=sharing
+
 For the past few months I've been working at Kang on a library for Python called fptools. Recently it has been open-sourced so I thought it can be fun to introduce you to what fptools is, what it's goals and what stands behind it.
 
 FP Tools is a utility library of commonly used **functions** for Python. The great majority of them used for **safe composable data transformation**.
